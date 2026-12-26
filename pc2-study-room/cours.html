@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#192632">
+<meta name="description" content="Cours PC2 organisés selon le programme annuel IPEIT : explications, exemples corrigés, exercices et ressources gratuites.">
+<title>PC2 — Cours détaillés | Study Room</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#253442;--muted:#75838d;--line:#e6ebed;--bg:#f5f7f6;--card:#fff;--nav:#192632;--accent:#c97658;--soft:#fff1e9;--green:#6f9a81;--blue:#668eaa;--shadow:0 12px 32px #2434420a}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font:14px "DM Sans",sans-serif}a{color:inherit}button,input,select{font:inherit}.app{min-height:100vh}.side{position:fixed;inset:0 auto 0 0;width:244px;background:var(--nav);color:#eaf0f3;padding:25px 16px;display:flex;flex-direction:column;z-index:8}.brand{display:flex;align-items:center;gap:10px;margin:0 8px 30px;text-decoration:none;color:#fff}.logo{width:38px;height:38px;border-radius:11px;background:#f1e5dc;color:#283947;display:grid;place-items:center;font:800 20px Manrope}.brand b{display:block;font:800 14px Manrope}.brand small{display:block;color:#9cabb5;font-size:9px;letter-spacing:1.5px;margin-top:2px}.nav-label{font-size:9px;letter-spacing:1.5px;color:#70818c;padding:0 10px 9px;font-weight:700}.nav{display:grid;gap:4px}.nav a{display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:8px;text-decoration:none;color:#aab6bf;font-size:11px}.nav a:hover,.nav a.active{background:#2a3d4d;color:#fff}.nav a.active{box-shadow:inset 3px 0 #e78c6b}.nav i{font-style:normal;width:17px;text-align:center;font-size:16px;color:#d29a7e}.side-note{margin-top:auto;background:#263947;border:1px solid #354a5a;border-radius:10px;padding:13px}.side-note b{font:700 11px Manrope}.side-note p{font-size:9px;color:#aab8c2;line-height:1.65;margin:6px 0 0}.main{margin-left:244px}.top{height:68px;background:#ffffffed;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:0 34px;backdrop-filter:blur(12px)}.crumb{font-size:10px;color:#89969e}.crumb a{color:#536470;text-decoration:none}.crumb b{color:#c97658;font-weight:700}.actions{display:flex;align-items:center;gap:8px}.search{display:flex;align-items:center;gap:8px;background:#fbfcfc;border:1px solid var(--line);border-radius:8px;padding:8px 10px;width:min(300px,35vw);color:#89969e}.search input{width:100%;border:0;outline:0;background:transparent;font-size:10px;color:var(--ink)}.theme,.menu{width:34px;height:34px;border:1px solid var(--line);background:#fff;border-radius:8px;color:#64727c;cursor:pointer}.menu{display:none}.content{max-width:1420px;margin:auto;padding:29px 34px 42px}.intro{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:18px}.eyebrow{font-size:9px;letter-spacing:1.5px;color:#a28f83;font-weight:700}.intro h1{font:800 clamp(27px,3.1vw,38px)/1.12 Manrope;letter-spacing:-1.4px;margin:9px 0 8px}.intro h1 em{color:var(--accent);font-style:normal}.intro p{font-size:11px;line-height:1.7;color:var(--muted);max-width:760px;margin:0}.tag{font-size:8px;letter-spacing:.8px;color:#a36c53;border:1px solid #f0e4dc;background:#fffaf7;padding:9px 11px;border-radius:5px;white-space:nowrap}.notice{background:#fff9ef;border:1px solid #f0e5d5;color:#806f5e;padding:12px 14px;border-radius:8px;font-size:10px;line-height:1.7;margin:18px 0 22px}.notice b{color:#735b45}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:18px 0}.filters{display:flex;gap:6px;flex-wrap:wrap}.filters button{border:1px solid var(--line);background:#fff;color:#71808a;border-radius:6px;padding:7px 10px;font-size:9px;cursor:pointer}.filters button.active,.filters button:hover{background:#263a49;color:#fff;border-color:#263a49}.result-count{font-size:9px;color:#99a3a9;white-space:nowrap}.layout{display:grid;grid-template-columns:225px minmax(0,1fr);gap:16px;align-items:start}.toc{position:sticky;top:87px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;max-height:calc(100vh - 105px);overflow:auto}.toc h2{font:700 11px Manrope;margin:0 0 8px}.toc .group{font-size:8px;letter-spacing:1.1px;color:#a3adb3;font-weight:700;margin:15px 0 6px}.toc a{display:block;font-size:9px;line-height:1.45;color:#73818a;text-decoration:none;padding:6px 7px;border-radius:5px}.toc a:hover{background:#f4f6f5;color:#344755}.lessons{min-width:0}.lesson{background:var(--card);border:1px solid var(--line);border-radius:11px;margin-bottom:14px;overflow:hidden;scroll-margin-top:85px}.lesson[hidden]{display:none}.lesson-head{display:flex;gap:14px;align-items:flex-start;padding:20px 21px 15px;border-bottom:1px solid #eff1f1}.lesson-no{width:35px;height:35px;flex:0 0 35px;border-radius:9px;background:var(--tint,#f7eee8);color:var(--tone,#b77d5c);display:grid;place-items:center;font:800 12px Manrope}.lesson-head h2{font:800 18px/1.25 Manrope;letter-spacing:-.35px;margin:3px 0 5px}.meta{font-size:8px;color:#a1aab0;letter-spacing:.7px;text-transform:uppercase}.lesson-head p{font-size:10px;color:var(--muted);line-height:1.6;margin:0}.lesson-body{padding:18px 21px 21px}.lesson-body h3{font:700 12px Manrope;margin:20px 0 8px;color:#334653}.lesson-body h3:first-child{margin-top:0}.lesson-body p,.lesson-body li{font-size:10px;line-height:1.75;color:#586873}.lesson-body p{margin:7px 0}.lesson-body ul,.lesson-body ol{padding-left:19px;margin:7px 0}.lesson-body li{padding:2px 0}.formula{background:#f4f6f5;border-left:3px solid #c98a6b;padding:10px 13px;border-radius:0 7px 7px 0;margin:10px 0;color:#324653;font:11px "DM Sans",sans-serif;overflow-x:auto}.formula strong{font-weight:700}.callout{background:#f0f5f7;border:1px solid #e4edf0;border-radius:7px;padding:10px 12px;margin:10px 0;color:#587486;font-size:9px;line-height:1.65}.callout.warn{background:#fff8ef;border-color:#f1e8d9;color:#876b50}.example{border:1px solid #e8ecec;border-radius:8px;margin:10px 0;overflow:hidden}.example-top{background:#f8f9f8;padding:8px 11px;font-size:9px;font-weight:700;color:#52636e}.example-body{padding:10px 12px}.example-body p{margin:5px 0}.steps{counter-reset:step;list-style:none!important;padding:0!important;margin:8px 0!important}.steps li{counter-increment:step;position:relative;padding:5px 0 5px 25px!important}.steps li:before{content:counter(step);position:absolute;left:0;top:5px;width:17px;height:17px;border-radius:50%;background:#f4ece7;color:#ad7559;display:grid;place-items:center;font-size:8px;font-weight:700}.exercise{border:1px solid #e9edee;border-radius:8px;margin:9px 0;overflow:hidden}.exercise>div{padding:10px 12px}.exercise strong{font:700 10px Manrope}.exercise p{margin:5px 0}.exercise details{border-top:1px solid #edf0f0;background:#fbfcfb}.exercise summary{cursor:pointer;padding:9px 12px;font-size:9px;color:#a46d53;font-weight:700}.exercise details>div{padding:0 12px 11px}.exercise details p{font-size:9px}.exercise details ol{padding-left:18px}.video-link{display:inline-flex;align-items:center;gap:6px;border:1px solid #e9e1da;background:#fffaf6;color:#a86d51;border-radius:6px;padding:8px 10px;text-decoration:none;font-size:9px;font-weight:700;margin:8px 6px 0 0}.video-link:hover{background:#f8eee7}.mark{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid #edf0f0;padding:12px 21px;background:#fcfdfc}.mark label{display:flex;align-items:center;gap:8px;font-size:9px;color:#75828a;cursor:pointer}.mark input{accent-color:#6f9a81;width:14px;height:14px}.mark small{font-size:8px;color:#a5afb4}.resources{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}.resource{background:#fff;border:1px solid var(--line);border-radius:9px;padding:13px;text-decoration:none;display:block;transition:.15s}.resource:hover{transform:translateY(-2px);box-shadow:var(--shadow)}.resource .r-label{font-size:8px;letter-spacing:1px;color:#a28f83;text-transform:uppercase}.resource b{display:block;font:700 11px Manrope;margin:6px 0}.resource p{font-size:9px;line-height:1.55;color:var(--muted);margin:0}.resource span{display:block;color:#bc795a;font-size:9px;font-weight:700;margin-top:10px}.playlist{margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:15px}.playlist h2{font:700 13px Manrope;margin:3px 0 8px}.playlist p{font-size:9px;color:var(--muted);line-height:1.6}.playlist iframe{display:block;width:100%;max-width:760px;aspect-ratio:16/9;border:0;border-radius:8px;background:#101820;margin-top:10px}.footer{border-top:1px solid var(--line);margin-top:27px;padding:14px 0 4px;display:flex;justify-content:space-between;gap:12px;color:#9ca7ad;font-size:8px}.empty{display:none;background:#fff;border:1px dashed #d7dfe1;border-radius:10px;padding:24px;text-align:center;color:#84929a;font-size:10px}.progressbar{height:6px;background:#edf1ef;border-radius:9px;overflow:hidden;margin-top:7px}.progressbar span{display:block;width:0;height:100%;background:#7da289;transition:width .2s}body.dark{--ink:#e7edf1;--muted:#a5b1b9;--line:#2b3944;--bg:#121c24;--card:#1a2731;--shadow:0 12px 32px #0003}body.dark .top{background:#1a2731ed}body.dark .crumb a,body.dark .crumb{color:#aab7bf}body.dark .search,body.dark .theme,body.dark .filters button,body.dark .resource,body.dark .playlist{background:#1a2731;border-color:#35434d;color:#d2dce1}body.dark .search input{color:#fff}body.dark .toc a{color:#b0bbc2}body.dark .toc a:hover{background:#263844;color:#fff}body.dark .lesson-body h3{color:#e2e9ec}body.dark .lesson-body p,body.dark .lesson-body li{color:#bcc7cd}body.dark .formula{background:#263641;color:#e0e8ec}body.dark .callout{background:#223540;border-color:#354c58;color:#b1c4ce}body.dark .callout.warn,body.dark .notice{background:#332f27;border-color:#514737;color:#d1c2af}body.dark .example{border-color:#33424c}body.dark .example-top,body.dark .exercise details{background:#23313a}body.dark .example-body,body.dark .exercise>div{background:#1a2731}body.dark .mark{background:#1a2731;border-color:#33424c}body.dark .exercise,body.dark .exercise details,body.dark .mark{border-color:#33424c}body.dark .resource p,body.dark .playlist p{color:#b4c0c7}body.dark .video-link{background:#302b28;border-color:#514238;color:#e0a58a}body.dark .filters button.active{background:#d18b6d;color:#17232e;border-color:#d18b6d}body.dark .empty{background:#1a2731;border-color:#35434d;color:#b9c4ca}
+@media(max-width:1000px){.side{width:215px}.main{margin-left:215px}.content{padding:25px 23px}.layout{grid-template-columns:190px minmax(0,1fr)}}
+@media(max-width:760px){.side{transform:translateX(-100%);transition:.2s;width:255px}.side.open{transform:translateX(0)}.main{margin-left:0}.menu{display:block}.top{padding:0 13px;gap:10px}.crumb{flex:1}.search{width:38px;padding:8px}.search input{display:none}.content{padding:21px 13px}.intro{display:block}.tag{display:inline-block;margin-top:13px}.layout{grid-template-columns:1fr}.toc{position:relative;top:auto;max-height:none;display:grid;grid-template-columns:1fr 1fr;gap:2px}.toc h2{grid-column:1/-1}.toc .group{grid-column:1/-1;margin-top:9px}.toolbar{align-items:flex-start;flex-direction:column}.resources{grid-template-columns:1fr}.lesson-head{padding:16px}.lesson-body{padding:15px 16px}.mark{padding:11px 16px}.result-count{align-self:flex-end}.footer{flex-wrap:wrap}}
+@media print{.side,.top,.toolbar,.toc,.resources,.playlist,.mark,.video-link{display:none!important}.main{margin:0}.content{padding:0;max-width:none}.layout{display:block}.lesson{break-inside:avoid;border:1px solid #ccc}.lesson[hidden]{display:block!important}.lesson-body p,.lesson-body li{color:#222}.exercise details>div{display:block!important}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="side" id="side">
+<a class="brand" href="index.html"><span class="logo">p₂</span><span><b>study room</b><small>PC · IPEIT</small></span></a>
+<div class="nav-label">ESPACE D'ÉTUDE</div>
+<nav class="nav">
+<a href="index.html"><i>⌂</i>Accueil</a>
+<a href="programme.html"><i>▧</i>Programme officiel complet</a>
+<a class="active" href="cours.html"><i>▤</i>Cours détaillés</a>
+<a href="index.html#view-videos"><i>▷</i>Vidéos & ressources</a>
+<a href="index.html#view-plan"><i>▦</i>Plan de révision</a>
+</nav>
+<div class="side-note"><b>Une notion à la fois.</b><p>Comprendre vaut mieux que parcourir dix chapitres trop vite. Commence par les prérequis, fais un exemple, puis essaie un exercice.</p></div>
+</aside>
+<main class="main">
+<header class="top">
+<button class="menu" id="menu" aria-label="Ouvrir le menu">☰</button>
+<div class="crumb"><a href="index.html">PC2 Study Room</a> / <b>Cours détaillés</b></div>
+<div class="actions">
+<label class="search" aria-label="Rechercher un cours">⌕ <input id="search" type="search" placeholder="Rechercher une notion…"></label>
+<button class="theme" id="theme" aria-label="Changer le thème">◐</button>
+</div>
+</header>
+<div class="content">
+<div class="intro">
+<div><div class="eyebrow">BIBLIOTHÈQUE DE COURS · 2ÈME ANNÉE PC</div><h1>Comprendre, puis <em>s'entraîner.</em></h1><p>Des cours rédigés en français, avec définitions, raisonnements détaillés, exemples guidés et exercices corrigés. Les notions sont reliées au programme annuel de PC2 fourni par l'IPEIT.</p></div>
+<span class="tag">COURS · EXEMPLES · EXERCICES</span>
+</div>
+<div class="notice"><b>À propos du premier semestre :</b> le document officiel consulté présente le programme annuel et ne répartit pas les chapitres par semestre. Cette page organise les notions par matière, sans inventer un ordre de premier semestre. Utilisez les titres de son cahier, les TD ou les contrôles de sa classe pour repérer les chapitres effectivement étudiés. Les explications ci-dessous sont des cours pédagogiques complémentaires construits à partir des intitulés du programme, pas des polycopiés officiels de l'IPEIT.</div>
+<div class="toolbar">
+<div class="filters" id="filters">
+<button class="active" data-filter="all">Tout</button><button data-filter="Mathématiques">Maths</button><button data-filter="Physique">Physique</button><button data-filter="Chimie">Chimie</button><button data-filter="STI / STA">STI / STA</button><button data-filter="Informatique">Informatique</button><button data-filter="Français">Français</button><button data-filter="Anglais">Anglais</button>
+</div>
+<div class="result-count" id="resultCount">13 cours affichés</div>
+</div>
+<div class="layout">
+<aside class="toc">
+<h2>Dans cette bibliothèque</h2>
+<div class="group">MATHÉMATIQUES</div>
+<a href="#math-series">01 · Séries numériques</a>
+<a href="#math-normes">02 · Espaces normés</a>
+<a href="#math-reduction">03 · Réduction</a>
+<div class="group">PHYSIQUE</div>
+<a href="#phys-fluides">04 · Mécanique des fluides</a>
+<a href="#phys-induction">05 · Induction</a>
+<div class="group">CHIMIE</div>
+<a href="#chim-organique">06 · Nomenclature & stéréo</a>
+<a href="#chim-potentiel">07 · Potentiel chimique</a>
+<div class="group">STI / STA</div>
+<a href="#sta-statique">08 · Torseurs & statique</a>
+<a href="#sta-grafcet">09 · GRAFCET</a>
+<div class="group">INFORMATIQUE</div>
+<a href="#info-maple">10 · Maple & systèmes</a>
+<div class="group">LANGUES</div>
+<a href="#fr-resume">11 · Résumé</a>
+<a href="#fr-essai">12 · Essai argumentatif</a>
+<a href="#en-writing">13 · Anglais : writing</a>
+<div class="group">SUIVI</div>
+<div style="font-size:9px;color:#8b999f;padding:4px 7px">Progression enregistrée sur cet appareil</div>
+<div class="progressbar"><span id="progressFill"></span></div>
+<div id="progressText" style="font-size:8px;color:#a1abb1;padding:6px 7px">0 / 13 cours terminés</div>
+</aside>
+<div class="lessons" id="lessons">
+<div class="empty" id="empty">Aucun cours ne correspond à cette recherche. Essayez un autre mot-clé ou une autre matière.</div>
+
+<article class="lesson" id="math-series" data-subject="Mathématiques" data-search="mathématiques analyse séries numériques convergence série géométrique comparaison d'alembert leibniz">
+<header class="lesson-head"><div class="lesson-no" style="--tint:#fcf0e9;--tone:#bd7758">01</div><div><div class="meta">MATHÉMATIQUES · ANALYSE</div><h2>Séries numériques réelles ou complexes</h2><p>Comprendre les sommes infinies, tester la convergence et choisir le bon critère.</p></div></header>
+<div class="lesson-body">
+<h3>1. Objectifs et prérequis</h3><p>À la fin de ce cours, tu dois savoir reconnaître une série, étudier la convergence de ses sommes partielles, utiliser les séries de référence et choisir un critère adapté. Il faut connaître les suites, les limites et les sommes finies.</p>
+<div class="callout"><b>Idée centrale.</b> Une série n'est pas une addition infinie que l'on effectue d'un seul coup. On étudie la limite des sommes finies successives.</div>
+<h3>2. Définition : sommes partielles</h3><p>Soit une suite réelle ou complexe (uₙ). La série de terme général uₙ est notée Σuₙ. Sa somme partielle d'ordre n est :</p>
+<div class="formula">Sₙ = u₀ + u₁ + … + uₙ = Σₖ₌₀ⁿ uₖ</div><p>La série <b>converge</b> si la suite (Sₙ) possède une limite finie S. On écrit alors Σuₙ = S. Sinon, elle diverge.</p>
+<p>Attention : la convergence dépend de la limite des sommes partielles, et pas seulement du comportement isolé des termes.</p>
+<h3>3. Première propriété : condition nécessaire</h3><p>Si Σuₙ converge, alors uₙ tend vers 0. En effet, pour n assez grand :</p>
+<div class="formula">uₙ = Sₙ − Sₙ₋₁ → S − S = 0</div><p>La réciproque est fausse. Par exemple, 1/n tend vers 0, mais la série harmonique Σ(1/n) diverge.</p>
+<h3>4. Séries de référence et critères</h3>
+<ul><li><b>Série géométrique :</b> Σqⁿ converge si et seulement si |q| &lt; 1 ; sa somme à partir de n = 0 vaut 1/(1−q).</li><li><b>Série de Riemann :</b> Σ(1/nᵅ), pour n ≥ 1, converge si et seulement si α &gt; 1.</li><li><b>Comparaison :</b> pour des termes positifs, si 0 ≤ uₙ ≤ vₙ à partir d'un certain rang et si Σvₙ converge, alors Σuₙ converge.</li><li><b>Équivalence :</b> si uₙ et vₙ sont positifs et uₙ/vₙ → 1, les deux séries ont la même nature.</li><li><b>Critère du quotient :</b> si |uₙ₊₁/uₙ| → ℓ, la série converge absolument si ℓ &lt; 1 et diverge si ℓ &gt; 1. Le cas ℓ = 1 ne permet pas de conclure.</li><li><b>Série alternée :</b> si uₙ = (−1)ⁿaₙ, avec aₙ positif, décroissant et tendant vers 0, la série converge. Le reste après N termes est majoré en valeur absolue par le premier terme oublié.</li></ul>
+<h3>5. Convergence absolue</h3><p>Si Σ|uₙ| converge, alors Σuₙ converge. On parle de convergence absolue. Une série peut converger sans converger absolument : Σ(−1)ⁿ⁺¹/n est l'exemple classique de convergence conditionnelle.</p>
+<div class="callout warn"><b>Erreur fréquente :</b> appliquer le critère du quotient lorsque sa limite vaut 1, puis conclure. Dans ce cas, il faut un autre outil : comparaison, équivalence, critère de Riemann ou étude directe.</div>
+<h3>6. Exemple entièrement guidé</h3>
+<div class="example"><div class="example-top">Exemple A — Série géométrique</div><div class="example-body"><p>Calculer Σₙ₌₀⁺∞ (1/3)ⁿ.</p><ol class="steps"><li>On reconnaît une série géométrique de raison q = 1/3.</li><li>Comme |q| = 1/3 &lt; 1, la série converge.</li><li>Sa somme vaut 1/(1−q) = 1/(1−1/3) = 3/2.</li></ol></div></div>
+<div class="example"><div class="example-top">Exemple B — Comparaison par équivalence</div><div class="example-body"><p>Étudier Σₙ₌₁⁺∞ n/(n³+2).</p><ol class="steps"><li>Les termes sont positifs.</li><li>On compare à 1/n² : [n/(n³+2)] ÷ [1/n²] = n³/(n³+2).</li><li>Cette limite vaut 1 : les termes sont équivalents à 1/n².</li><li>La série de Riemann Σ1/n² converge car 2 &gt; 1. La série demandée converge donc.</li></ol></div></div>
+<h3>7. Exercices d'entraînement</h3>
+<div class="exercise"><div><strong>Exercice 1 · Série géométrique</strong><p>Étudier la nature et calculer, si possible, Σₙ₌₀⁺∞ (−2/5)ⁿ.</p></div><details><summary>Voir la correction détaillée</summary><div><p>La raison est q = −2/5. Son module vaut 2/5 &lt; 1 : la série converge. Sa somme vaut 1/[1−(−2/5)] = 1/(7/5) = <b>5/7</b>.</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 2 · Série de Riemann</strong><p>Étudier Σₙ₌₁⁺∞ 1/n^(3/2).</p></div><details><summary>Voir la correction détaillée</summary><div><p>C'est une série de Riemann de paramètre α = 3/2. Puisque 3/2 &gt; 1, elle <b>converge</b>.</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 3 · Critère du quotient</strong><p>Étudier Σₙ₌₁⁺∞ 2ⁿ/n!.</p></div><details><summary>Voir la correction détaillée</summary><div><p>Posons uₙ = 2ⁿ/n!. Alors uₙ₊₁/uₙ = 2/(n+1), qui tend vers 0. Comme 0 &lt; 1, la série converge absolument. En utilisant le développement de eˣ, sa somme vaut e²−1 si l'indice commence à n = 1.</p></div></details></div>
+<h3>8. À retenir</h3><p>Écris toujours le terme général, vérifie les hypothèses du critère choisi, et distingue convergence simple et convergence absolue. Si uₙ ne tend pas vers 0, la série diverge immédiatement ; si uₙ tend vers 0, il faut continuer l'étude.</p>
+<a class="video-link" href="https://youtube.com/playlist?list=PLQwEPvvRgENOO0gr0C0JrzpwYn2kzXXtA" target="_blank" rel="noopener">▷ Voir la playlist TUNIVERSITY</a><a class="video-link" href="https://www.archiveprepa.tn/2pc" target="_blank" rel="noopener">↗ TD et documents PC2</a>
+</div>
+<div class="mark"><label><input type="checkbox" data-done="math-series"> J'ai compris ce cours et essayé les exercices</label><small>À cocher après l'entraînement</small></div>
+</article>
+
+<article class="lesson" id="math-normes" data-subject="Mathématiques" data-search="mathématiques analyse espace vectoriel norme convergence équivalence dimension finie">
+<header class="lesson-head"><div class="lesson-no" style="--tint:#fcf0e9;--tone:#bd7758">02</div><div><div class="meta">MATHÉMATIQUES · ANALYSE</div><h2>Espaces vectoriels normés et convergence</h2><p>Mesurer la taille d'un vecteur et formaliser la convergence dans un espace vectoriel.</p></div></header>
+<div class="lesson-body">
+<h3>1. Espace vectoriel et norme</h3><p>Un espace vectoriel E est un ensemble dans lequel on peut additionner deux vecteurs et multiplier un vecteur par un scalaire, en respectant les règles usuelles. Une <b>norme</b> est une fonction qui mesure la taille d'un vecteur.</p>
+<div class="formula">||·|| : E → ℝ₊ ; elle vérifie : positivité, séparation, homogénéité et inégalité triangulaire.</div>
+<ul><li>||x|| ≥ 0, et ||x|| = 0 si et seulement si x = 0.</li><li>||λx|| = |λ| ||x||.</li><li>||x+y|| ≤ ||x|| + ||y||.</li></ul>
+<p>Dans ℝ², trois normes usuelles sont :</p><div class="formula">|| (x,y) ||₂ = √(x²+y²) ; || (x,y) ||₁ = |x|+|y| ; || (x,y) ||∞ = max(|x|,|y|).</div>
+<h3>2. Convergence d'une suite de vecteurs</h3><p>Une suite (xₙ) converge vers x si la distance entre xₙ et x tend vers zéro :</p><div class="formula">xₙ → x ⇔ ||xₙ − x|| → 0</div><p>Pour la norme euclidienne de ℝ², cela revient à demander que chacune des deux coordonnées converge vers la coordonnée correspondante de x.</p>
+<h3>3. Équivalence des normes en dimension finie</h3><p>Deux normes ||·||ₐ et ||·||ᵦ sont équivalentes s'il existe des constantes c,C strictement positives telles que :</p><div class="formula">c||x||ₐ ≤ ||x||ᵦ ≤ C||x||ₐ, pour tout x ∈ E.</div><p>Théorème important : sur un espace vectoriel de dimension finie, toutes les normes sont équivalentes. Ainsi, toutes donnent les mêmes suites convergentes, les mêmes ouverts et les mêmes applications continues.</p>
+<div class="callout"><b>Attention.</b> Le résultat « toutes les normes sont équivalentes » dépend de la dimension finie. Il ne faut pas l'appliquer automatiquement à un espace de dimension infinie.</div>
+<h3>4. Exemple guidé</h3><div class="example"><div class="example-top">Comparer deux normes sur ℝ²</div><div class="example-body"><p>Pour x = (3,−4), on a ||x||₂ = 5, ||x||₁ = 7 et ||x||∞ = 4. On vérifie bien :</p><p>||x||∞ ≤ ||x||₂ ≤ ||x||₁ ≤ 2||x||∞.</p><p>Les constantes 1 et 2 montrent déjà l'équivalence de ||·||₂ et ||·||∞ dans ℝ².</p></div></div>
+<h3>5. Exercices</h3>
+<div class="exercise"><div><strong>Exercice 1</strong><p>Calculer les trois normes de x = (−2,5).</p></div><details><summary>Correction</summary><div><p>||x||₁ = 2+5 = <b>7</b> ; ||x||₂ = √(4+25) = <b>√29</b> ; ||x||∞ = <b>5</b>.</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 2</strong><p>Montrer que la suite xₙ = (1/n, 2/n) converge vers (0,0) pour la norme euclidienne.</p></div><details><summary>Correction</summary><div><p>||xₙ||₂ = √(1/n²+4/n²) = √5/n. Cette quantité tend vers 0, donc xₙ → (0,0).</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 3</strong><p>Pourquoi la convergence coordonnée par coordonnée suffit-elle dans ℝ² ?</p></div><details><summary>Correction</summary><div><p>Si xₙ=(aₙ,bₙ), x=(a,b), et aₙ→a, bₙ→b, alors ||xₙ−x||₂ = √[(aₙ−a)²+(bₙ−b)²] → 0. La convergence des coordonnées entraîne donc la convergence vectorielle.</p></div></details></div>
+<h3>6. Vérification rapide</h3><p>Avant d'utiliser une norme, vérifie ses trois propriétés algébriques et la positivité. Dans les exercices de convergence en dimension finie, choisis la norme qui rend le calcul le plus simple.</p>
+<a class="video-link" href="https://www.youtube.com/@tuniversity" target="_blank" rel="noopener">▷ Vidéos d'algèbre et d'analyse</a><a class="video-link" href="https://www.archiveprepa.tn/2pc" target="_blank" rel="noopener">↗ Cours et TD PC2</a>
+</div>
+<div class="mark"><label><input type="checkbox" data-done="math-normes"> J'ai compris ce cours et essayé les exercices</label><small>À cocher après l'entraînement</small></div>
+</article>
+
+<article class="lesson" id="math-reduction" data-subject="Mathématiques" data-search="mathématiques algèbre réduction endomorphisme valeurs propres vecteurs propres diagonalisation matrices">
+<header class="lesson-head"><div class="lesson-no" style="--tint:#fcf0e9;--tone:#bd7758">03</div><div><div class="meta">MATHÉMATIQUES · ALGÈBRE</div><h2>Valeurs propres et réduction d'un endomorphisme</h2><p>Repérer les directions invariantes et simplifier une matrice par diagonalisation.</p></div></header>
+<div class="lesson-body">
+<h3>1. Définitions</h3><p>Soit A une matrice carrée. Un vecteur non nul x est un vecteur propre associé à λ si Ax = λx. Le nombre λ est alors une valeur propre. On résout donc :</p><div class="formula">(A − λI)x = 0, avec x ≠ 0.</div>
+<p>Une matrice est diagonalisable s'il existe une matrice inversible P et une matrice diagonale D telles que A = PDP⁻¹. Les colonnes de P sont des vecteurs propres et les coefficients diagonaux de D sont les valeurs propres correspondantes.</p>
+<h3>2. Polynôme caractéristique</h3><p>Les valeurs propres sont les racines du polynôme caractéristique χA(λ)=det(A−λI). Pour chaque racine, on calcule le noyau de A−λI afin de trouver les vecteurs propres.</p>
+<p>Pour une matrice n×n ayant n valeurs propres distinctes, la matrice est diagonalisable. Lorsque des valeurs propres sont répétées, il faut comparer les dimensions des sous-espaces propres et la multiplicité algébrique.</p>
+<h3>3. Exemple détaillé</h3><div class="example"><div class="example-top">Diagonaliser A = [[2,1],[0,3]]</div><div class="example-body"><ol class="steps"><li>χA(λ)=det([[2−λ,1],[0,3−λ]])=(2−λ)(3−λ). Les valeurs propres sont 2 et 3.</li><li>Pour λ=2 : (A−2I)x=0 donne y=0. On peut choisir v₁=(1,0).</li><li>Pour λ=3 : (A−3I)x=0 donne y=x. On peut choisir v₂=(1,1).</li><li>Les deux vecteurs sont indépendants. Donc P=[[1,1],[0,1]] et D=diag(2,3).</li><li>P⁻¹=[[1,−1],[0,1]], et A=PDP⁻¹.</li></ol><p>Conséquence : Aⁿ=PDⁿP⁻¹, donc Aⁿ=[[2ⁿ,3ⁿ−2ⁿ],[0,3ⁿ]]. La puissance d'une matrice devient un calcul diagonal.</p></div></div>
+<h3>4. Méthode d'examen</h3><ol><li>Calculer det(A−λI) et factoriser.</li><li>Résoudre (A−λI)x=0 pour chaque valeur propre.</li><li>Choisir une base de chaque sous-espace propre.</li><li>Vérifier que l'on obtient n vecteurs propres indépendants.</li><li>Former P et D, puis vérifier A=PDP⁻¹.</li></ol>
+<h3>5. Exercices</h3>
+<div class="exercise"><div><strong>Exercice 1</strong><p>Déterminer les valeurs propres de A=diag(4,−1,2).</p></div><details><summary>Correction</summary><div><p>Pour une matrice diagonale, les valeurs propres sont ses coefficients diagonaux : <b>4, −1 et 2</b>. Elle est déjà diagonale.</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 2</strong><p>La matrice [[1,1],[0,1]] est-elle diagonalisable ?</p></div><details><summary>Correction</summary><div><p>La seule valeur propre est λ=1, de multiplicité algébrique 2. Le système (A−I)x=0 donne y=0 ; le sous-espace propre est de dimension 1. Il n'existe pas deux vecteurs propres indépendants : la matrice n'est pas diagonalisable.</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 3</strong><p>Pourquoi une matrice diagonalisée facilite-t-elle le calcul de Aⁿ ?</p></div><details><summary>Correction</summary><div><p>Si A=PDP⁻¹, alors Aⁿ=PDⁿP⁻¹. La matrice D étant diagonale, Dⁿ s'obtient en élevant chaque coefficient diagonal à la puissance n.</p></div></details></div>
+<a class="video-link" href="https://www.youtube.com/@tuniversity" target="_blank" rel="noopener">▷ Vidéos de réduction</a><a class="video-link" href="https://www.archiveprepa.tn/2pc" target="_blank" rel="noopener">↗ TD d'algèbre PC2</a>
+</div>
+<div class="mark"><label><input type="checkbox" data-done="math-reduction"> J'ai compris ce cours et essayé les exercices</label><small>À cocher après l'entraînement</small></div>
+</article>
+
+<article class="lesson" id="phys-fluides" data-subject="Physique" data-search="physique mécanique fluides cinématique débit conservation masse équation bernoulli">
+<header class="lesson-head"><div class="lesson-no" style="--tint:#edf4f9;--tone:#608bad">04</div><div><div class="meta">PHYSIQUE · MÉCANIQUE DES FLUIDES</div><h2>Cinématique des fluides et débit</h2><p>Décrire un écoulement, calculer un débit et relier les vitesses dans une conduite.</p></div></header>
+<div class="lesson-body">
+<h3>1. Décrire un fluide en mouvement</h3><p>Un fluide peut être décrit par un champ de vitesse v(M,t). En description eulérienne, on observe la vitesse au point M de l'espace à l'instant t. Une ligne de courant est une courbe tangente en chaque point au vecteur vitesse instantané.</p>
+<p>Un écoulement est stationnaire lorsque les grandeurs observées en un point ne dépendent pas du temps. Il est incompressible lorsque la masse volumique reste constante pour les particules de fluide ; pour un fluide homogène incompressible, on obtient div(v)=0.</p>
+<h3>2. Débit volumique et débit massique</h3><p>Le débit volumique Q est le volume qui traverse une section par unité de temps. Pour un écoulement uniforme perpendiculaire à une section S :</p><div class="formula">Q = S v  (en m³·s⁻¹) ; débit massique Dₘ = ρQ  (en kg·s⁻¹).</div>
+<p>Dans une conduite sans branchement, en régime stationnaire incompressible, le débit volumique est conservé :</p><div class="formula">S₁v₁ = S₂v₂.</div><p>La vitesse augmente donc lorsque la section diminue.</p>
+<h3>3. Équation de conservation de la masse</h3><div class="formula">∂ρ/∂t + div(ρv) = 0.</div><p>Cette équation exprime que la masse ne disparaît pas et ne se crée pas dans un volume de contrôle. Si ρ est constante, elle devient div(v)=0.</p>
+<h3>4. Relation de Bernoulli</h3><p>Pour un écoulement permanent, incompressible et parfait (viscosité négligée), le long d'une même ligne de courant, on peut écrire :</p><div class="formula">p + ½ρv² + ρgz = constante.</div><ul><li>p : pression (Pa).</li><li>½ρv² : énergie cinétique volumique (Pa).</li><li>ρgz : énergie potentielle de pesanteur volumique (Pa).</li></ul>
+<div class="callout warn"><b>Conditions indispensables :</b> ne pas utiliser Bernoulli sans vérifier la stationnarité, l'incompressibilité, l'absence de pertes visqueuses significatives, et le fait que les deux points sont sur la même ligne de courant (sauf cas particulier irrotationnel).</div>
+<h3>5. Exemple guidé</h3><div class="example"><div class="example-top">Une conduite horizontale se rétrécit</div><div class="example-body"><p>La section passe de 4 cm² à 2 cm². La vitesse initiale vaut 1 m·s⁻¹. L'eau a une masse volumique ρ=1000 kg·m⁻³. Déterminer la vitesse finale et la différence de pression si Bernoulli est applicable.</p><ol class="steps"><li>Conservation du débit : S₁v₁=S₂v₂, donc v₂=(4/2)×1=2 m·s⁻¹.</li><li>La conduite est horizontale : z₁=z₂.</li><li>Bernoulli donne p₁−p₂=½ρ(v₂²−v₁²).</li><li>p₁−p₂=500×(4−1)=1500 Pa. La pression diminue dans la partie rapide.</li></ol></div></div>
+<h3>6. Exercices</h3>
+<div class="exercise"><div><strong>Exercice 1</strong><p>Une conduite de section 6 cm² transporte un fluide à 0,5 m·s⁻¹. Calculer Q en m³·s⁻¹.</p></div><details><summary>Correction</summary><div><p>S=6×10⁻⁴ m². Q=Sv=6×10⁻⁴×0,5 = <b>3×10⁻⁴ m³·s⁻¹</b>.</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 2</strong><p>La section est divisée par trois. Que devient la vitesse dans un écoulement stationnaire incompressible ?</p></div><details><summary>Correction</summary><div><p>S₁v₁=S₂v₂ et S₂=S₁/3. Donc v₂=3v₁ : la vitesse est multipliée par trois.</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 3</strong><p>Citer deux situations où Bernoulli ne doit pas être appliquée directement.</p></div><details><summary>Correction</summary><div><p>Par exemple : écoulement fortement visqueux avec pertes de charge importantes ; écoulement non stationnaire ; fluide compressible sans modèle adapté. Il faut toujours vérifier les hypothèses avant de calculer.</p></div></details></div>
+<a class="video-link" href="https://www.youtube.com/@tuniversity" target="_blank" rel="noopener">▷ Vidéos de mécanique des fluides</a><a class="video-link" href="https://www.archiveprepa.tn/2pc" target="_blank" rel="noopener">↗ TD et cours de physique</a>
+</div>
+<div class="mark"><label><input type="checkbox" data-done="phys-fluides"> J'ai compris ce cours et essayé les exercices</label><small>À cocher après l'entraînement</small></div>
+</article>
+
+<article class="lesson" id="phys-induction" data-subject="Physique" data-search="physique électromagnétisme induction faraday lenz flux magnétique auto induction bobine">
+<header class="lesson-head"><div class="lesson-no" style="--tint:#edf4f9;--tone:#608bad">05</div><div><div class="meta">PHYSIQUE · ÉLECTROMAGNÉTISME</div><h2>Induction électromagnétique et auto-induction</h2><p>Comprendre comment une variation de flux magnétique crée une force électromotrice.</p></div></header>
+<div class="lesson-body">
+<h3>1. Flux magnétique</h3><p>Le flux du champ magnétique à travers une surface orientée S est :</p><div class="formula">Φ = ∬ B · dS.</div><p>Dans le cas d'un champ uniforme traversant une surface plane, Φ = BS cos(θ), où θ est l'angle entre B et la normale à la surface. Le flux dépend donc de l'intensité du champ, de l'aire et de l'orientation.</p>
+<h3>2. Loi de Faraday et loi de Lenz</h3><p>Une variation temporelle du flux à travers un circuit fermé induit une force électromotrice :</p><div class="formula">e = − dΦ/dt  (pour une spire) ; e = −N dΦ/dt  (pour N spires).</div><p>Le signe moins traduit la loi de Lenz : le courant induit prend un sens tel que les effets magnétiques qu'il produit s'opposent à la variation du flux qui lui donne naissance. Il ne s'oppose pas forcément au champ initial, mais à sa variation.</p>
+<h3>3. Auto-induction</h3><p>Quand le courant d'une bobine varie, le champ qu'elle produit varie aussi et elle crée sa propre tension induite. Pour une bobine linéaire :</p><div class="formula">Φ propre = L i ; e = −L di/dt.</div><p>L est l'inductance, exprimée en henrys (H). L'énergie magnétique stockée dans une inductance idéale vaut :</p><div class="formula">Eₘ = ½ L i².</div>
+<h3>4. Régime transitoire d'un circuit RL</h3><p>Pour une bobine idéale d'inductance L en série avec une résistance R et alimentée par une tension constante E, le courant après fermeture de l'interrupteur est :</p><div class="formula">i(t) = (E/R)(1 − e^(−t/τ)), avec τ = L/R.</div><p>La constante τ est le temps caractéristique : après un temps de l'ordre de τ, le courant s'approche de sa valeur finale E/R. Le courant d'une inductance ne peut pas varier brutalement dans le modèle idéal.</p>
+<h3>5. Exemple guidé</h3><div class="example"><div class="example-top">Variation du flux dans une bobine</div><div class="example-body"><p>Une bobine de 50 spires voit le flux par spire passer de 2,0 mWb à zéro en 0,10 s. Calculer la valeur absolue de la force électromotrice moyenne induite.</p><ol class="steps"><li>Variation par spire : |ΔΦ|=2,0×10⁻³ Wb.</li><li>Durée : Δt=0,10 s.</li><li>|e|=N|ΔΦ|/Δt=50×2,0×10⁻³/0,10.</li><li>|e|=<b>1,0 V</b>. Le sens est déterminé par la loi de Lenz.</li></ol></div></div>
+<h3>6. Exercices</h3>
+<div class="exercise"><div><strong>Exercice 1</strong><p>Un flux augmente de 0,004 Wb à 0,010 Wb en 0,2 s dans une spire. Calculer la valeur absolue de e moyenne.</p></div><details><summary>Correction</summary><div><p>|ΔΦ|=0,006 Wb. |e|=0,006/0,2 = <b>0,03 V</b>.</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 2</strong><p>Une inductance de 0,5 H est parcourue par un courant qui augmente de 2 A à 5 A en 0,1 s. Déterminer |e|.</p></div><details><summary>Correction</summary><div><p>|di/dt|=(5−2)/0,1=30 A·s⁻¹. |e|=L|di/dt|=0,5×30=<b>15 V</b>.</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 3</strong><p>Quel est le rôle du signe moins dans la loi de Faraday ?</p></div><details><summary>Correction</summary><div><p>Il exprime la loi de Lenz : la réponse induite s'oppose à la variation de flux qui la provoque. Le sens réel se détermine avec l'orientation choisie pour le circuit et la règle de la main droite.</p></div></details></div>
+<a class="video-link" href="https://www.youtube.com/@tuniversity" target="_blank" rel="noopener">▷ Vidéos d'induction</a><a class="video-link" href="https://www.archiveprepa.tn/2pc" target="_blank" rel="noopener">↗ TD de physique PC2</a>
+</div>
+<div class="mark"><label><input type="checkbox" data-done="phys-induction"> J'ai compris ce cours et essayé les exercices</label><small>À cocher après l'entraînement</small></div>
+</article>
+
+<article class="lesson" id="chim-organique" data-subject="Chimie" data-search="chimie organique nomenclature stéréochimie isomérie carbone chiral R S">
+<header class="lesson-head"><div class="lesson-no" style="--tint:#f8eef1;--tone:#b77e8b">06</div><div><div class="meta">CHIMIE · CHIMIE ORGANIQUE</div><h2>Nomenclature et stéréochimie organiques</h2><p>Passer d'une formule à un nom systématique et comprendre l'organisation spatiale des molécules.</p></div></header>
+<div class="lesson-body">
+<h3>1. Identifier la structure avant de nommer</h3><p>Pour nommer une molécule organique, commence par repérer sa fonction principale, sa chaîne carbonée et les insaturations. Le nom doit permettre de reconstruire la structure sans ambiguïté.</p>
+<ol><li>Repérer le groupe fonctionnel prioritaire (acide carboxylique, ester, aldéhyde, cétone, alcool, amine, etc.).</li><li>Choisir la plus longue chaîne contenant la fonction principale et, si possible, le maximum d'insaturations.</li><li>Numéroter la chaîne pour donner les plus petits indices à la fonction principale, puis aux insaturations et substituants selon les règles de priorité.</li><li>Nommer les substituants et les classer par ordre alphabétique (en ignorant les multiplicateurs di-, tri- pour l'alphabet).</li><li>Assembler les indices, préfixes et suffixe de la fonction principale.</li></ol>
+<h3>2. Exemple de nomenclature</h3><div class="example"><div class="example-top">CH₃–CH(OH)–CH₂–CH₃</div><div class="example-body"><ol class="steps"><li>La chaîne principale comporte quatre carbones : butane.</li><li>La fonction principale est l'alcool : suffixe -ol.</li><li>On numérote depuis l'extrémité la plus proche du groupe OH.</li><li>Le groupe OH est sur le carbone 2 : le nom est <b>butan-2-ol</b>.</li></ol></div></div>
+<h3>3. Stéréoisomérie</h3><p>Deux molécules peuvent avoir la même formule développée plane mais une disposition spatiale différente. Un carbone tétraédrique lié à quatre substituants différents est un centre stéréogène (souvent appelé carbone asymétrique). Une molécule et son image miroir non superposable forment une paire d'énantiomères.</p>
+<p>Pour attribuer une configuration R ou S, applique les règles de Cahn–Ingold–Prelog :</p>
+<ol><li>Classer les quatre substituants par priorité selon le numéro atomique de l'atome directement lié au centre : le plus grand numéro atomique reçoit la priorité 1.</li><li>En cas d'égalité, comparer les atomes suivants, rang par rang, jusqu'à la première différence.</li><li>Orienter le substituant de priorité 4 vers l'arrière.</li><li>Suivre le chemin 1 → 2 → 3 : sens horaire = R ; sens antihoraire = S.</li></ol>
+<div class="callout warn"><b>Important :</b> si le groupe de priorité 4 pointe vers l'avant, il faut inverser le résultat observé. Un nom comme « butan-2-ol » ne suffit pas à dire R ou S : il faut une représentation spatiale (liaisons en coin plein et en pointillé).</div>
+<h3>4. Exemple de priorités</h3><div class="example"><div class="example-top">Centre stéréogène de CH₃–CH(Br)–CH₂–CH₃</div><div class="example-body"><p>Les quatre groupes reliés au carbone 2 sont Br, H, CH₃ et CH₂CH₃. Les priorités sont : Br (Z=35) en 1 ; CH₂CH₃ en 2 ; CH₃ en 3 ; H en 4. Il faut ensuite regarder le sens 1→2→3 avec H placé derrière pour conclure R ou S.</p></div></div>
+<h3>5. Exercices</h3>
+<div class="exercise"><div><strong>Exercice 1</strong><p>Nommer CH₃–CH₂–CH₂–OH.</p></div><details><summary>Correction</summary><div><p>La chaîne compte trois carbones et le groupe OH est en position 1 : <b>propan-1-ol</b>.</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 2</strong><p>Le carbone central de CH₃–CH(Cl)–CH₃ est-il un centre stéréogène ?</p></div><details><summary>Correction</summary><div><p>Non. Il est lié à deux groupes CH₃ identiques. Il ne possède donc pas quatre substituants différents.</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 3</strong><p>Entre Br et O, quel atome reçoit la priorité CIP la plus élevée lorsqu'ils sont directement liés au centre ?</p></div><details><summary>Correction</summary><div><p>Br possède Z=35 et O possède Z=8. Br reçoit donc la priorité la plus élevée.</p></div></details></div>
+<a class="video-link" href="https://www.youtube.com/@tuniversity" target="_blank" rel="noopener">▷ Stéréoisomérie et chimie organique</a><a class="video-link" href="https://www.archiveprepa.tn/2pc" target="_blank" rel="noopener">↗ Documents de chimie PC2</a>
+</div>
+<div class="mark"><label><input type="checkbox" data-done="chim-organique"> J'ai compris ce cours et essayé les exercices</label><small>À cocher après l'entraînement</small></div>
+</article>
+
+<article class="lesson" id="chim-potentiel" data-subject="Chimie" data-search="chimie inorganique potentiel chimique équilibre phases diagramme état règle phases clapeyron">
+<header class="lesson-head"><div class="lesson-no" style="--tint:#f8eef1;--tone:#b77e8b">07</div><div><div class="meta">CHIMIE · CHIMIE INORGANIQUE</div><h2>Potentiel chimique et équilibres de phases</h2><p>Relier l'équilibre thermodynamique, les changements d'état et les diagrammes de phases.</p></div></header>
+<div class="lesson-body">
+<h3>1. Potentiel chimique</h3><p>Le potentiel chimique μᵢ d'un constituant i mesure la variation de l'énergie libre de Gibbs lorsque l'on ajoute une petite quantité de ce constituant, à température et pression fixées et en maintenant les quantités des autres constituants constantes :</p><div class="formula">μᵢ = (∂G/∂nᵢ)₍T,P,nⱼ₎.</div>
+<p>Il joue un rôle analogue à un potentiel : la matière évolue spontanément dans le sens qui diminue le potentiel thermodynamique pertinent, sous les contraintes du système. À l'équilibre entre deux phases α et β d'un même constituant :</p><div class="formula">μᵢ(α) = μᵢ(β).</div>
+<h3>2. Règle des phases de Gibbs</h3><p>Pour un système non réactif, le nombre de degrés de liberté (variance) est :</p><div class="formula">F = C − P + 2,</div><p>où C est le nombre de constituants indépendants et P le nombre de phases. Pour un système condensé où la pression est considérée constante, on utilise souvent F = C − P + 1.</p>
+<p>Exemple : un corps pur (C=1) dans une seule phase (P=1) a F=2. On peut choisir indépendamment la température et la pression. Lorsqu'un corps pur est en équilibre liquide-vapeur (P=2), F=1 : si la température est imposée, la pression d'équilibre est fixée.</p>
+<h3>3. Relation de Clapeyron</h3><p>Sur une ligne d'équilibre entre deux phases d'un corps pur :</p><div class="formula">dP/dT = ΔH / (T ΔV).</div><p>ΔH est l'enthalpie molaire de transition et ΔV la variation de volume molaire entre les deux phases. Pour la vaporisation, ΔH&gt;0 et ΔV&gt;0, donc la pente de la courbe d'équilibre est positive.</p>
+<h3>4. Formule de Clausius–Clapeyron</h3><p>Si la vapeur est assimilée à un gaz parfait, si le volume du liquide est négligeable devant celui de la vapeur et si ΔHᵥₐₚ est presque constant sur l'intervalle étudié, on obtient :</p><div class="formula">ln(P₂/P₁) = −(ΔHᵥₐₚ/R)(1/T₂ − 1/T₁).</div><p>Utilise les températures en kelvins et des unités cohérentes. La formule est une approximation, pas une loi universelle sans hypothèses.</p>
+<h3>5. Exemple guidé de variance</h3><div class="example"><div class="example-top">Corps pur au point triple</div><div class="example-body"><p>Au point triple, un corps pur coexiste sous trois phases : solide, liquide et vapeur. C=1 et P=3, donc F=1−3+2=0. Il n'y a aucun degré de liberté : température et pression sont imposées simultanément.</p></div></div>
+<h3>6. Exercices</h3>
+<div class="exercise"><div><strong>Exercice 1</strong><p>Calculer la variance d'un mélange binaire en deux phases à pression variable, avec C=2 et P=2.</p></div><details><summary>Correction</summary><div><p>F=C−P+2=2−2+2=<b>2</b>.</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 2</strong><p>Calculer la variance d'un corps pur à l'équilibre entre solide et liquide.</p></div><details><summary>Correction</summary><div><p>C=1 et P=2, donc F=1−2+2=<b>1</b>. Une variable intensive peut être choisie librement ; l'autre est alors déterminée sur la courbe d'équilibre.</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 3</strong><p>Pourquoi la température doit-elle être exprimée en kelvins dans Clausius–Clapeyron ?</p></div><details><summary>Correction</summary><div><p>La relation provient de la thermodynamique et utilise la température absolue dans les rapports et les inverses de T. Une température en degrés Celsius n'est pas une échelle absolue.</p></div></details></div>
+<a class="video-link" href="https://www.youtube.com/@tuniversity" target="_blank" rel="noopener">▷ Diagrammes d'état et chimie inorganique</a><a class="video-link" href="https://www.archiveprepa.tn/2pc" target="_blank" rel="noopener">↗ Diagrammes binaires et TD</a>
+</div>
+<div class="mark"><label><input type="checkbox" data-done="chim-potentiel"> J'ai compris ce cours et essayé les exercices</label><small>À cocher après l'entraînement</small></div>
+</article>
+
+<article class="lesson" id="sta-statique" data-subject="STI / STA" data-search="sti sta mécanique statique torseur force moment principe fondamental statique">
+<header class="lesson-head"><div class="lesson-no" style="--tint:#edf5ef;--tone:#739b83">08</div><div><div class="meta">STI / STA · MÉCANIQUE</div><h2>Torseurs d'action mécanique et statique</h2><p>Modéliser un ensemble de forces et écrire les conditions d'équilibre.</p></div></header>
+<div class="lesson-body">
+<h3>1. Force et moment</h3><p>Une action mécanique extérieure sur un système peut être modélisée par une force F appliquée en un point A. Son moment au point O vaut :</p><div class="formula">M⃗O(F⃗) = OA⃗ × F⃗.</div><p>Le moment mesure la tendance de la force à faire tourner le système autour de O. En 2D, si la force est dans le plan, le moment selon z vaut Mₒ,z = xFᵧ − yFₓ.</p>
+<h3>2. Torseur des actions mécaniques</h3><p>Le torseur d'un ensemble d'actions au point O rassemble la résultante R et le moment résultant Mₒ :</p><div class="formula">{T}₍O₎ = { R⃗ ; M⃗O }.</div><p>La résultante est la somme des forces : R⃗=ΣF⃗ᵢ. Le moment résultant est la somme des moments de toutes les forces par rapport au même point O.</p>
+<p>Lorsqu'on change de point de réduction de O à A, le moment devient :</p><div class="formula">M⃗A = M⃗O + AO⃗ × R⃗.</div>
+<h3>3. Principe fondamental de la statique</h3><p>Dans un référentiel galiléen, un solide en équilibre vérifie :</p><div class="formula">ΣF⃗ext = 0⃗ et ΣM⃗O,ext = 0⃗.</div><p>En problème plan, ces équations fournissent généralement trois équations scalaires : somme des forces selon x nulle, somme des forces selon y nulle et somme des moments selon z nulle.</p>
+<h3>4. Exemple guidé : poutre sur deux appuis</h3><div class="example"><div class="example-top">Une poutre horizontale de 4 m porte une charge de 200 N au milieu</div><div class="example-body"><p>Les deux appuis A et B sont symétriques et fournissent des réactions verticales Rₐ et Rᵦ vers le haut.</p><ol class="steps"><li>Équilibre vertical : Rₐ + Rᵦ − 200 = 0.</li><li>Moment en A : Rᵦ×4 − 200×2 = 0.</li><li>Donc Rᵦ=100 N.</li><li>La première équation donne Rₐ=100 N.</li></ol><p>La symétrie est cohérente avec les deux réactions identiques.</p></div></div>
+<h3>5. Méthode systématique</h3><ol><li>Isoler le système étudié et représenter toutes les actions extérieures.</li><li>Choisir un repère et préciser les sens positifs.</li><li>Écrire la résultante des forces et les moments par rapport à un point choisi intelligemment.</li><li>Résoudre les équations, puis vérifier les unités et le sens des réactions.</li></ol>
+<h3>6. Exercices</h3>
+<div class="exercise"><div><strong>Exercice 1</strong><p>Une force de 10 N agit perpendiculairement à une barre à 0,3 m du point O. Calculer le moment en valeur absolue.</p></div><details><summary>Correction</summary><div><p>|M|=F×d=10×0,3=<b>3 N·m</b>.</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 2</strong><p>Un solide est soumis à deux forces opposées de même intensité, dont les droites d'action sont confondues. Est-il en équilibre ?</p></div><details><summary>Correction</summary><div><p>La résultante est nulle. Les moments sont également opposés et se compensent car les droites d'action sont confondues : le solide est en équilibre.</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 3</strong><p>Pourquoi choisir le point d'appui pour calculer un moment peut-il simplifier un problème ?</p></div><details><summary>Correction</summary><div><p>La réaction appliquée en ce point a un bras de levier nul, donc son moment par rapport à ce point est nul. Une inconnue disparaît de l'équation de moment.</p></div></details></div>
+<a class="video-link" href="https://www.archiveprepa.tn/2pc" target="_blank" rel="noopener">↗ Documents et TD STI / mécanique</a><a class="video-link" href="https://www.youtube.com/@tuniversity" target="_blank" rel="noopener">▷ Ressources vidéo PC2</a>
+</div>
+<div class="mark"><label><input type="checkbox" data-done="sta-statique"> J'ai compris ce cours et essayé les exercices</label><small>À cocher après l'entraînement</small></div>
+</article>
+
+<article class="lesson" id="sta-grafcet" data-subject="STI / STA" data-search="sti sta automatique système séquentiel grafcet étapes transitions réceptivités">
+<header class="lesson-head"><div class="lesson-no" style="--tint:#edf5ef;--tone:#739b83">09</div><div><div class="meta">STI / STA · AUTOMATIQUE</div><h2>Systèmes séquentiels et GRAFCET</h2><p>Décrire le fonctionnement d'un automatisme à l'aide d'étapes, de transitions et d'actions.</p></div></header>
+<div class="lesson-body">
+<h3>1. À quoi sert un GRAFCET ?</h3><p>Un système séquentiel évolue entre plusieurs états en fonction d'événements ou de conditions. Le GRAFCET est un langage graphique de description du comportement séquentiel d'un système automatisé.</p>
+<ul><li><b>Étape :</b> état dans lequel le système peut se trouver. Une étape initiale est représentée par un symbole particulier.</li><li><b>Action :</b> opération associée à une étape active, par exemple commander un moteur.</li><li><b>Transition :</b> liaison entre des étapes, franchie lorsque la condition associée (réceptivité) est vraie.</li><li><b>Réceptivité :</b> condition logique de franchissement, par exemple bouton Marche ou capteur fin de course.</li></ul>
+<h3>2. Règles de fonctionnement</h3><p>Une transition peut être franchie lorsque toutes les étapes immédiatement précédentes sont actives et que sa réceptivité est vraie. Le franchissement désactive les étapes précédentes et active les étapes suivantes. Les actions des étapes actives sont exécutées selon leur nature.</p>
+<h3>3. Exemple : marche et arrêt d'un moteur</h3><div class="example"><div class="example-top">Description textuelle d'un GRAFCET simple</div><div class="example-body"><ol class="steps"><li>Étape initiale 0 : moteur arrêté.</li><li>Transition 0→1 : bouton Marche appuyé.</li><li>Étape 1 : action « moteur en marche ».</li><li>Transition 1→0 : bouton Arrêt appuyé.</li><li>Retour à l'étape 0 : le moteur est arrêté.</li></ol><p>Le schéma doit représenter l'étape initiale, les deux étapes, les transitions et leurs conditions. La commande électrique réelle doit également tenir compte des dispositifs de sécurité.</p></div></div>
+<h3>4. Comment analyser un exercice</h3><ol><li>Écrire les différents états physiques de la machine.</li><li>Pour chaque état, préciser l'action qui doit être active.</li><li>Identifier l'événement qui permet de passer à l'état suivant.</li><li>Vérifier le retour à l'état initial et les situations de blocage.</li><li>Tracer le GRAFCET avec les conditions de transition clairement écrites.</li></ol>
+<h3>5. Exercices</h3>
+<div class="exercise"><div><strong>Exercice 1</strong><p>Dans un système avec une étape 2 active et une transition sortante de réceptivité « capteur=1 », quand la transition peut-elle être franchie ?</p></div><details><summary>Correction</summary><div><p>Elle peut être franchie lorsque l'étape 2 est active et que la condition capteur=1 est vraie.</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 2</strong><p>Quelle différence existe entre une étape et une transition ?</p></div><details><summary>Correction</summary><div><p>Une étape décrit un état du système et peut porter des actions. Une transition décrit une condition logique qui autorise le passage d'un état à un autre.</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 3</strong><p>Pourquoi faut-il tester le scénario d'arrêt et le retour à l'état initial ?</p></div><details><summary>Correction</summary><div><p>Pour vérifier que le cycle est complet, qu'aucune étape ne reste active par erreur et que le système peut être remis dans un état connu et sûr.</p></div></details></div>
+<a class="video-link" href="https://www.archiveprepa.tn/2pc" target="_blank" rel="noopener">↗ Programme STI / automatique</a>
+</div>
+<div class="mark"><label><input type="checkbox" data-done="sta-grafcet"> J'ai compris ce cours et essayé les exercices</label><small>À cocher après l'entraînement</small></div>
+</article>
+
+<article class="lesson" id="info-maple" data-subject="Informatique" data-search="informatique maple matrices vecteurs gauss systèmes linéaires solve linearsolve">
+<header class="lesson-head"><div class="lesson-no" style="--tint:#f0eef8;--tone:#8c83b3">10</div><div><div class="meta">INFORMATIQUE · MAPLE</div><h2>Maple : matrices et systèmes linéaires</h2><p>Construire une matrice, résoudre un système et vérifier le résultat sans abandonner le raisonnement mathématique.</p></div></header>
+<div class="lesson-body">
+<h3>1. La démarche avant le logiciel</h3><p>Maple est un outil de calcul formel. Il ne remplace pas la compréhension : avant de saisir une commande, identifie les inconnues, les équations, la dimension de la matrice et la méthode attendue (résolution directe, élimination de Gauss, calcul matriciel).</p>
+<h3>2. Déclarer une matrice</h3><div class="formula"><pre>with(LinearAlgebra):
+A := Matrix([[2,1],[1,-1]]);
+b := Vector([5,1]);</pre></div><p>La première ligne charge le paquet d'algèbre linéaire. A est une matrice 2×2 et b un vecteur à deux composantes.</p>
+<h3>3. Résoudre un système</h3><p>Le système Ax=b peut être résolu avec LinearSolve :</p><div class="formula"><pre>x := LinearSolve(A,b);
+A . x;</pre></div><p>Le produit A.x doit redonner b. Cette vérification est importante : elle détecte une erreur de saisie ou une mauvaise interprétation des équations.</p>
+<h3>4. Exemple guidé</h3><div class="example"><div class="example-top">Résoudre 2x+y=5 et x−y=1</div><div class="example-body"><ol class="steps"><li>On lit A=[[2,1],[1,−1]] et b=[5,1].</li><li>On saisit A et b dans Maple, puis on exécute LinearSolve(A,b).</li><li>À la main, additionner les deux équations donne 3x=6, donc x=2.</li><li>En remplaçant dans x−y=1 : 2−y=1, donc y=1.</li><li>Vérification : 2×2+1=5 et 2−1=1. La solution est (2,1).</li></ol></div></div>
+<h3>5. Méthode de Gauss</h3><p>On construit la matrice augmentée [A|b], puis on applique des opérations élémentaires sur les lignes : échange de deux lignes, multiplication d'une ligne par un scalaire non nul, addition à une ligne d'un multiple d'une autre. Ces opérations conservent l'ensemble des solutions.</p>
+<div class="callout"><b>À connaître :</b> le logiciel peut afficher une solution sans expliquer pourquoi elle est unique. En examen, précise le rang, le nombre d'inconnues et la compatibilité du système lorsque la question le demande.</div>
+<h3>6. Exercices</h3>
+<div class="exercise"><div><strong>Exercice 1</strong><p>Écrire la matrice A et le vecteur b pour x+2y=4 et 3x−y=2.</p></div><details><summary>Correction</summary><div><p>A=[[1,2],[3,−1]] et b=[4,2]. Dans Maple : A:=Matrix([[1,2],[3,-1]]); b:=Vector([4,2]);</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 2</strong><p>Pourquoi vérifier A.x=b après la résolution ?</p></div><details><summary>Correction</summary><div><p>Cette vérification confirme que le vecteur obtenu satisfait bien toutes les équations initiales. Elle permet de repérer une faute de saisie ou une erreur de calcul.</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 3</strong><p>Quelles sont les trois opérations élémentaires de Gauss ?</p></div><details><summary>Correction</summary><div><p>Échanger deux lignes ; multiplier une ligne par un scalaire non nul ; ajouter à une ligne un multiple d'une autre ligne.</p></div></details></div>
+<a class="video-link" href="https://www.archiveprepa.tn/2pc" target="_blank" rel="noopener">↗ Ressources informatiques PC2</a><a class="video-link" href="https://www.youtube.com/@tuniversity" target="_blank" rel="noopener">▷ Vidéos d'informatique</a>
+</div>
+<div class="mark"><label><input type="checkbox" data-done="info-maple"> J'ai compris ce cours et essayé les exercices</label><small>À cocher après l'entraînement</small></div>
+</article>
+
+<article class="lesson" id="fr-resume" data-subject="Français" data-search="français résumé texte argumentatif thèse arguments reformulation réduction nombre mots">
+<header class="lesson-head"><div class="lesson-no" style="--tint:#faf4e7;--tone:#b49352">11</div><div><div class="meta">FRANÇAIS · LE RÉSUMÉ</div><h2>Résumer un texte argumentatif</h2><p>Identifier la thèse, hiérarchiser les arguments et reformuler fidèlement dans un nombre de mots imposé.</p></div></header>
+<div class="lesson-body">
+<h3>1. Comprendre avant de réduire</h3><p>Un résumé n'est ni une suite de phrases copiées, ni un commentaire personnel. Il restitue la pensée de l'auteur de manière fidèle, condensée et ordonnée. Il faut respecter la thèse, les arguments essentiels et la progression du texte.</p>
+<h3>2. Méthode en cinq étapes</h3><ol><li><b>Lire l'ensemble :</b> repérer le thème général, le problème soulevé et la position de l'auteur.</li><li><b>Découper :</b> attribuer à chaque paragraphe une idée principale.</li><li><b>Hiérarchiser :</b> distinguer les arguments essentiels des exemples, répétitions et illustrations.</li><li><b>Reformuler :</b> écrire avec ses propres mots sans modifier le sens ni ajouter une opinion.</li><li><b>Compter et relire :</b> respecter le nombre de mots demandé et vérifier les liens logiques.</li></ol>
+<h3>3. Mini-exemple original</h3><div class="example"><div class="example-top">Texte d'entraînement inventé pour ce cours</div><div class="example-body"><p>« Les outils numériques facilitent l'accès au savoir. Un élève peut consulter des cours, comparer des explications et travailler à son rythme. Pourtant, l'abondance d'informations ne garantit pas l'apprentissage : sans méthode, l'élève se disperse et confond la consultation avec la compréhension. L'école doit donc apprendre à vérifier les sources, organiser le travail et exercer l'esprit critique. Le numérique devient alors un moyen au service de l'autonomie, plutôt qu'une fin en soi. »</p><p><b>Thèse :</b> le numérique aide l'apprentissage à condition d'être accompagné d'une méthode et d'un esprit critique.</p><p><b>Arguments :</b> accès facilité au savoir ; risque de dispersion ; nécessité d'apprendre à vérifier et organiser.</p><p><b>Résumé possible :</b> Les outils numériques élargissent l'accès au savoir, mais leur utilité dépend d'une méthode. L'école doit former les élèves à vérifier les informations et à organiser leur travail pour développer leur autonomie.</p></div></div>
+<h3>4. Réduire sans déformer</h3><ul><li>Remplacer une liste d'exemples par la catégorie qu'ils illustrent, si le sens reste exact.</li><li>Éviter les répétitions et les expressions qui n'ajoutent aucune idée.</li><li>Conserver les connecteurs qui traduisent une opposition, une cause ou une conséquence.</li><li>Ne jamais transformer une nuance (« souvent », « parfois ») en affirmation absolue.</li></ul>
+<h3>5. Exercices</h3>
+<div class="exercise"><div><strong>Exercice 1</strong><p>Dans le mini-texte, quelle phrase exprime la limite du numérique ?</p></div><details><summary>Correction</summary><div><p>« Pourtant, l'abondance d'informations ne garantit pas l'apprentissage : sans méthode, l'élève se disperse et confond la consultation avec la compréhension. »</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 2</strong><p>Proposer un titre de six mots maximum au mini-texte.</p></div><details><summary>Correction possible</summary><div><p>« Le numérique au service de l'apprentissage ». D'autres formulations sont acceptables si elles respectent la thèse.</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 3</strong><p>Pourquoi ne faut-il pas ajouter un exemple personnel dans un résumé ?</p></div><details><summary>Correction</summary><div><p>Le résumé restitue le raisonnement de l'auteur. Un exemple personnel ajoute une idée extérieure et transforme le résumé en commentaire.</p></div></details></div>
+<h3>6. Vérification finale</h3><p>Le texte résumé doit rester neutre, fidèle, cohérent, personnel dans la formulation et conforme à la limite de mots. Compte les mots selon la convention demandée par l'enseignant.</p>
+</div>
+<div class="mark"><label><input type="checkbox" data-done="fr-resume"> J'ai compris ce cours et essayé les exercices</label><small>À cocher après l'entraînement</small></div>
+</article>
+
+<article class="lesson" id="fr-essai" data-subject="Français" data-search="français essai argumentatif problématique thèse plan arguments exemples transitions">
+<header class="lesson-head"><div class="lesson-no" style="--tint:#faf4e7;--tone:#b49352">12</div><div><div class="meta">FRANÇAIS · L'ESSAI</div><h2>Construire un essai argumentatif</h2><p>Transformer un sujet en problématique, organiser un raisonnement et défendre une position nuancée.</p></div></header>
+<div class="lesson-body">
+<h3>1. Comprendre le sujet</h3><p>Un essai argumentatif doit répondre précisément à une question. Avant d'écrire, définis les mots importants du sujet, repère la tension entre les idées et formule la question centrale à laquelle ton texte répondra.</p>
+<h3>2. Préparer un plan cohérent</h3><ol><li><b>Introduction :</b> présenter le thème, définir les termes utiles et annoncer la problématique.</li><li><b>Développement :</b> avancer deux ou trois arguments organisés. Chaque paragraphe défend une idée, l'explique et l'illustre.</li><li><b>Nuance :</b> reconnaître une limite ou une objection importante, puis y répondre.</li><li><b>Conclusion :</b> répondre clairement à la problématique et rappeler les idées essentielles sans introduire un nouvel argument.</li></ol>
+<h3>3. Structure d'un paragraphe</h3><div class="formula">Idée directrice → explication → exemple précis → lien avec la problématique.</div><p>Les connecteurs logiques rendent le raisonnement lisible : d'abord, ensuite, en effet, toutefois, en revanche, par conséquent, enfin.</p>
+<h3>4. Sujet guidé</h3><div class="example"><div class="example-top">Sujet : « Le progrès technique suffit-il à améliorer la vie humaine ? »</div><div class="example-body"><p><b>Problématique :</b> les innovations améliorent-elles automatiquement la société, ou leurs effets dépendent-ils de la manière dont elles sont conçues et utilisées ?</p><p><b>Plan possible :</b></p><ol><li>Le progrès technique peut améliorer la santé, les communications et les conditions de travail.</li><li>Il peut aussi créer des risques : inégalités d'accès, dépendance, atteintes à la vie privée ou conséquences environnementales.</li><li>Ses bénéfices dépendent donc de choix collectifs, de règles et d'une utilisation responsable.</li></ol></div></div>
+<h3>5. Exemple de paragraphe argumentatif</h3><p>Le progrès technique peut améliorer concrètement les conditions de vie. Dans le domaine médical, les outils de diagnostic permettent de détecter certaines maladies plus tôt et d'adapter les traitements. Cette évolution montre que l'innovation peut réduire la souffrance et élargir les possibilités de soin. Toutefois, ces avancées ne profitent pleinement à la société que si elles restent accessibles et utilisées avec discernement.</p>
+<h3>6. Exercices</h3>
+<div class="exercise"><div><strong>Exercice 1</strong><p>Formuler une problématique pour : « Les réseaux sociaux rapprochent-ils réellement les individus ? »</p></div><details><summary>Correction possible</summary><div><p>Les réseaux sociaux créent-ils des liens plus forts entre les personnes, ou remplacent-ils parfois les relations directes par des échanges superficiels ?</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 2</strong><p>Donner un argument et un exemple pour défendre l'idée que la lecture reste utile à l'ère numérique.</p></div><details><summary>Correction possible</summary><div><p>Argument : la lecture développe la concentration et la compréhension de textes complexes. Exemple : lire régulièrement un essai oblige à suivre un raisonnement sur plusieurs pages, sans se limiter à des informations fragmentées.</p></div></details></div>
+<div class="exercise"><div><strong>Exercice 3</strong><p>Pourquoi un paragraphe ne doit-il pas contenir plusieurs idées principales sans lien ?</p></div><details><summary>Correction</summary><div><p>Le lecteur ne sait plus quel argument le paragraphe défend. Une idée directrice unique permet de développer une explication, une preuve ou un exemple de manière cohérente.</p></div></details></div>
+</div>
+<div class="mark"><label><input type="checkbox" data-done="fr-essai"> J'ai compris ce cours et essayé les exercices</label><small>À cocher après l'entraînement</small></div>
+</article>
+
+<article class="lesson" id="en-writing" data-subject="Anglais" data-search="anglais grammar argumentative paragraph opinion writing technology environment">
+<header class="lesson-head"><div class="lesson-no" style="--tint:#faf4e7;--tone:#b49352">13</div><div><div class="meta">ANGLAIS · WRITING & GRAMMAR</div><h2>Writing an argumentative paragraph</h2><p>Express an opinion clearly, support it with reasons and examples, and connect ideas logically.</p></div></header>
+<div class="lesson-body">
+<h3>1. Paragraph structure</h3><p>A strong argumentative paragraph usually contains four elements:</p><ol><li><b>Topic sentence:</b> state the main idea or opinion.</li><li><b>Reason:</b> explain why you hold this opinion.</li><li><b>Example or evidence:</b> make the reason concrete.</li><li><b>Concluding sentence:</b> connect the argument to the question.</li></ol>
+<h3>2. Useful connectors</h3><ul><li>Adding ideas: furthermore, moreover, in addition.</li><li>Contrasting ideas: however, nevertheless, on the other hand.</li><li>Giving reasons: because, since, as.</li><li>Showing results: therefore, consequently, as a result.</li><li>Giving examples: for instance, for example, such as.</li></ul>
+<h3>3. Grammar reminder</h3><p>Use the present simple for general facts and opinions. Use modal verbs carefully: can expresses ability or possibility; should gives advice; must expresses strong obligation. In an argumentative paragraph, avoid switching tense without a reason.</p>
+<h3>4. Worked example</h3><div class="example"><div class="example-top">Topic: Should schools teach students how to use technology responsibly?</div><div class="example-body"><p>Schools should teach students how to use technology responsibly because digital tools are part of everyday life. For example, students need to recognise unreliable information and protect their personal data. Moreover, learning to manage screen time can help them stay focused. Therefore, digital responsibility should be an important part of modern education.</p></div></div>
+<h3>5. Practice</h3>
+<div class="exercise"><div><strong>Exercise 1</strong><p>Complete: “Technology is useful; ______, it can also create privacy risks.” Choose a contrasting connector.</p></div><details><summary>Answer</summary><div><p><b>However</b> or <b>nevertheless</b>.</p></div></details></div>
+<div class="exercise"><div><strong>Exercise 2</strong><p>Write one topic sentence about renewable energy.</p></div><details><summary>Possible answer</summary><div><p>“Investing in renewable energy is essential for reducing the environmental impact of electricity production.”</p></div></details></div>
+<div class="exercise"><div><strong>Exercise 3</strong><p>Correct the sentence: “Students should learns how to check information.”</p></div><details><summary>Answer</summary><div><p>“Students should <b>learn</b> how to check information.” After a modal verb such as should, use the base form of the verb.</p></div></details></div>
+</div>
+<div class="mark"><label><input type="checkbox" data-done="en-writing"> I understand this lesson and tried the exercises</label><small>Mark complete after practice</small></div>
+</article>
+
+<div class="resources">
+<a class="resource" href="https://www.archiveprepa.tn/2pc" target="_blank" rel="noopener"><div class="r-label">Archive de ressources</div><b>Archive Prépa · 2ème PC</b><p>Documents de cours, TD, exercices et certains contrôles déposés par la communauté. Vérifier l'établissement et l'année de chaque document.</p><span>Ouvrir la bibliothèque ↗</span></a>
+<a class="resource" href="https://youtube.com/playlist?list=PLQwEPvvRgENOO0gr0C0JrzpwYn2kzXXtA" target="_blank" rel="noopener"><div class="r-label">Vidéos publiques</div><b>Playlist TUNIVERSITY</b><p>Playlist partagée par l'étudiant. Les vidéos restent hébergées par leurs créateurs sur YouTube.</p><span>Voir la playlist ↗</span></a>
+<a class="resource" href="https://www.youtube.com/@tuniversity" target="_blank" rel="noopener"><div class="r-label">Chaîne vidéo</div><b>TUNIVERSITY · YouTube</b><p>Explications et séances de révision en mathématiques, physique et chimie pour les classes préparatoires tunisiennes.</p><span>Voir la chaîne ↗</span></a>
+</div>
+<div class="playlist"><div class="eyebrow">APPRENDRE AUSSI EN VIDÉO</div><h2>Playlist TUNIVERSITY</h2><p>La playlist s'ouvre ici lorsque YouTube autorise l'intégration. Si elle ne s'affiche pas, utilise le lien juste au-dessus pour l'ouvrir directement.</p><iframe src="https://www.youtube.com/embed/videoseries?list=PLQwEPvvRgENOO0gr0C0JrzpwYn2kzXXtA" title="Playlist PC2 TUNIVERSITY" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="notice"><b>Comment utiliser les documents externes :</b> Archive Prépa est une archive communautaire gratuite, pas un éditeur officiel de l'IPEIT. TUNIVERSITY propose aussi une plateforme avec abonnements ; cette page ne promet pas que tous ses cours écrits ou TD sont gratuits. Les liens vidéo publics et les documents réellement accessibles gratuitement sont indiqués comme tels.</div>
+<div class="footer"><span>PC2 Study Room · Projet indépendant d'aide aux études</span><span>Le programme officiel reste la référence pour le périmètre des matières.</span><a href="programme.html">Voir le programme complet ↗</a></div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<script>
+(function(){
+  const side=document.getElementById('side');
+  document.getElementById('menu').addEventListener('click',()=>side.classList.toggle('open'));
+  const theme=document.getElementById('theme');
+  if(localStorage.getItem('pc2-theme')==='dark')document.body.classList.add('dark');
+  theme.addEventListener('click',()=>{document.body.classList.toggle('dark');localStorage.setItem('pc2-theme',document.body.classList.contains('dark')?'dark':'light')});
+  const items=[...document.querySelectorAll('.lesson')];
+  const filters=[...document.querySelectorAll('[data-filter]')];
+  const search=document.getElementById('search');
+  let active='all';
+  function apply(){
+    const q=search.value.trim().toLocaleLowerCase();
+    let shown=0;
+    items.forEach(el=>{
+      const subject=el.dataset.subject;
+      const text=(el.dataset.search+' '+el.innerText).toLocaleLowerCase();
+      const ok=(active==='all'||subject===active)&&(!q||text.includes(q));
+      el.hidden=!ok;if(ok)shown++;
+    });
+    document.getElementById('resultCount').textContent=shown+' cours affiché'+(shown>1?'s':'');
+    document.getElementById('empty').style.display=shown?'none':'block';
+  }
+  filters.forEach(btn=>btn.addEventListener('click',()=>{
+    filters.forEach(b=>b.classList.toggle('active',b===btn));
+    active=btn.dataset.filter;apply();
+  }));
+  search.addEventListener('input',apply);
+  const boxes=[...document.querySelectorAll('[data-done]')];
+  const key='pc2-course-progress';
+  let done={};
+  try{done=JSON.parse(localStorage.getItem(key)||'{}')||{}}catch(e){done={}}
+  function updateProgress(){
+    const count=boxes.filter(b=>b.checked).length;
+    document.getElementById('progressFill').style.width=(count/boxes.length*100)+'%';
+    document.getElementById('progressText').textContent=count+' / '+boxes.length+' cours terminés';
+    localStorage.setItem(key,JSON.stringify(done));
+  }
+  boxes.forEach(b=>{
+    b.checked=!!done[b.dataset.done];
+    b.addEventListener('change',()=>{done[b.dataset.done]=b.checked;updateProgress()});
+  });
+  updateProgress();
+  document.querySelectorAll('.toc a').forEach(a=>a.addEventListener('click',()=>side.classList.remove('open')));
+})();
+</script>
+</body>
+</html>
